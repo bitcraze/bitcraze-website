@@ -95,11 +95,11 @@ Start by unpacking the box. It should contain the following items:
   </tr>
   <tr>
     <td width="120">
-      <img src="/images/getting-started/connector-pins.webp" alt="Short and long expansion connector pins" width="120">
+      <img src="/images/getting-started/connector-pins.webp" alt="Short and medium pins" width="120">
     </td>
     <td>
-      2 x Short expansion connector pins (1×10, 2mm spacing, 8 or 9 mm long) <br>
-      2 x Long expansion connector pins (1×10, 2mm spacing, 14 or 15 mm long)
+      2 x Short pins 9+2+2mm <br>
+      2 x Medium pins 15+2+2mm
     </td>
   </tr>
   <tr>
@@ -236,7 +236,7 @@ slipping out and also protect the electronics.
 {% endsi_step %}
 
 {% si_step Attach pins %}
-There are two types of pins in the box, long and short ones. Find the long ones and insert them into the expansion connector from below.
+There are two types of pins in the box, medium and short ones. Find the medium ones and insert them into the expansion connector from below.
 
 {% tutorialVideo /videos/pin_headers.mp4 %}
 {% endsi_step %}
