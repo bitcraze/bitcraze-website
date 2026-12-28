@@ -38,10 +38,10 @@ The expansion decks are **attached with pins**. Learn more about the different k
 
 The pins can be inserted from either the **top or the bottom**, depending on configuration. It is most often recommended to insert the pins from the bottom since this gives more room to attach decks on the bottom and also avoids landing deck-first if a crash happens. One case where it is recommended to insert the pins from above is when using the short pins and the Battery Holder deck.
 
-Below are three schematics showing three different use cases of expansion boards and what male expansion pins to use with them.
+Below are three schematics showing three different use cases of expansion boards and what pins to use with them.
 {% img Short pins; wide; /images/getting-started/pinheaders-usage-short.png %}
-{% img Long pins 2 on top; wide; /images/getting-started/pinheaders-usage-long-2-top.png %}
-{% img Long pins top and bottom; wide; /images/getting-started/pinheaders-usage-long-1-top-one-bottom.png %}
+{% img Medium pins 2 on top; wide; /images/getting-started/pinheaders-usage-long-2-top.png %}
+{% img Medium pins top and bottom; wide; /images/getting-started/pinheaders-usage-long-1-top-one-bottom.png %}
 {% endsi_step %}
 
 {% si_intro Using a deck %}

@@ -79,7 +79,7 @@ Start by mounting the big quad deck on the frame. After that connect the ESCs ac
 
 The front of the Crazyflie 2.x should be pointing in the direction of the arrows (front) on the BigQuad deck.
 
-If the frame allows it, the Crazyflie 2.x motors can be kept mounted but it is fine to remove them as well. Attach and connect the Crazyflie 2.x using either the long or short deck pins. Use the included nylon spacer and screws to secure the Crazyflie 2.x in place and to keep it level.
+If the frame allows it, the Crazyflie 2.x motors can be kept mounted but it is fine to remove them as well. Attach and connect the Crazyflie 2.x using either the medium or short pins. Use the included nylon spacer and screws to secure the Crazyflie 2.x in place and to keep it level.
 
 ![Crazyflie with bigquad deck](/images/documentation/wiki/bigquaddeck-2.jpg)
 
